@@ -182,6 +182,11 @@ Founders who want the issues fixed and a custom launch video delivered within 48
 python3 -m unittest -v test_launch_audit.py
 ```
 
+## Related Tools
+
+- [remotion-launch-kit](https://github.com/yfdcbigb/remotion-launch-kit): free MIT Remotion starter kit + AI agent `SKILL.md` for a 1280x720 launch teaser video from one JSON file.
+- [Remotion Launch Video Pro Pack ($49)](https://launchboost-48h.dafen5285.workers.dev/kit): 6 templates (16:9, 1:1, 9:16, small business, audit-to-pitch, changelog), moving watermark, and batch renderer.
+
 ## License
 
 MIT
