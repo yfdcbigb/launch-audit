@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "launch-audit"
+version = "0.1.0"
+description = "Zero-dependency CLI that audits a landing page for 7 common launch killers: noindex, robots.txt, sitemap, canonical, social cards, JSON-LD and product video."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+keywords = ["seo", "audit", "landing-page", "launch", "cli", "opengraph", "sitemap"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Internet :: WWW/HTTP :: Site Management",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://launchboost-48h.dafen5285.workers.dev/audit"
+
+[project.scripts]
+launch-audit = "launch_audit:main"
+
+[tool.setuptools]
+py-modules = ["launch_audit"]
