@@ -185,9 +185,9 @@ python3 -m unittest -v test_launch_audit.py
 ## Related Tools
 
 - [remotion-launch-kit](https://github.com/yfdcbigb/remotion-launch-kit): free MIT Remotion starter kit + AI agent `SKILL.md` for a 1280x720 launch teaser video from one JSON file.
-- [Remotion Launch Video Pro Pack ($49)](https://launchboost-48h.dafen5285.workers.dev/kit): 6 templates (16:9, 1:1, 9:16, small business, audit-to-pitch, changelog), moving watermark, and batch renderer.
+- [LaunchKit Pro v1.1.0 ($19)](https://launchboost-48h.dafen5285.workers.dev/kit): 6 templates (16:9, 1:1, 9:16, small business, audit-to-pitch, changelog), moving watermark, and batch renderer.
 - [vibe-launch-audit](https://github.com/yfdcbigb/vibe-launch-audit): free MIT 12-point pre-launch audit CLI + AI agent `SKILL.md` for vibe-coded websites, including local build folders, favicon, viewport, and leaked-secret checks.
-- [Ship-Ready Launch Pack ($29) or Full Launch Bundle ($69)](https://launchboost-48h.dafen5285.workers.dev/launch-pack): auto-fix HTML patcher, 6 programmatic 1200x630 OG card templates, and a CI pre-launch gate; the $69 bundle adds the $49 Remotion Video Kit (Save $9).
+- [Ship-Ready Launch Pack ($19)](https://launchboost-48h.dafen5285.workers.dev/launch-pack): auto-fix HTML patcher, 6 programmatic 1200x630 OG card templates, and a CI pre-launch gate. Sold separately from LaunchKit Pro.
 
 ## License
 
